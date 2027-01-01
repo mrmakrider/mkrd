@@ -10,3 +10,8 @@
 .cxx
 local.properties
 .vscode
+
+# Local / logs
+.env
+*.log
+.kotlin/
