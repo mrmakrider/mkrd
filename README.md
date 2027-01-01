@@ -1,21 +1,24 @@
-# `Cloudstream3 Plugin Repo Template`
+# mkrd
 
-Template for a [Cloudstream3](https://github.com/recloudstream) plugin repo
+> **Status: placeholder / not actively maintained.**
 
-**⚠️ Make sure you check "Include all branches" when using this template**
+This repository was created from the CloudStream3 plugin repo template and
+was never developed into a real plugin repo. It still contains only the
+template's `ExampleProvider`; there are no usable plugins here.
 
- 
-## Getting started with writing your first plugin
+For the maintained Arabic CloudStream plugins, see
+[d3rabi](https://github.com/mrmakrider/d3rabi).
 
-This template includes 1 example plugin.
-
-1. Open the root build.gradle.kts, read the comments and replace all the placeholders
-2. Familiarize yourself with the project structure. Most files are commented
-3. Build or deploy your first plugin using:
-   - Windows: `.\gradlew.bat ExampleProvider:make` or `.\gradlew.bat ExampleProvider:deployWithAdb`
-   - Linux & Mac: `./gradlew ExampleProvider:make` or `./gradlew ExampleProvider:deployWithAdb`
+This repo is kept for reference and may be archived. No support or updates
+are promised.
 
 ## Attribution
 
-This template as well as the gradle plugin and the whole plugin system is **heavily** based on [Aliucord](https://github.com/Aliucord).
-*Go use it, it's a great mobile discord client mod!*
+The original template, gradle plugin and plugin system are heavily based on
+[Aliucord](https://github.com/Aliucord) and the
+[CloudStream3](https://github.com/recloudstream) plugin template.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Template/example code remains subject to its
+original upstream terms where they apply.
